@@ -3,7 +3,8 @@ Main UI Layouts are shown and briefly explained here. Below, in the storyboard s
 
 ### Login/Signup Screen
 The first screen a user will be presented with when opening the app for the first time; prompts the user to either log into an existing account, or register for a new one.
-![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/login_signup.png)
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/login_signup.png" width="126">
+
 
 ### All Habits
 The All Habits activity, where a user will be brought to after successful login/registration. Displays all of users habits currently being tracked.
