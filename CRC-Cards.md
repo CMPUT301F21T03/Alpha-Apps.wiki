@@ -1,1 +1,1 @@
-CRC Cards to go here
+![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/crc_cards.png)
