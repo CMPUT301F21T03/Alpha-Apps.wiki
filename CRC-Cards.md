@@ -11,7 +11,7 @@
 ### HabitFeed
 ![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/crc%20card%20-%20habitfeed.png)
 ### ProfileActivity
-![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/crc%20card%20-%20editableprofileactivity.png)
+![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/crc%20card%20-%20profileactivity.png)
 ### EditableProfileActivity
 ![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/crc%20card%20-%20editableprofileactivity.png)
 ### FollowableProfileActivity
