@@ -27,7 +27,7 @@ The Today activity, which populates with a user's habits that are scheduled to b
 
 <img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/today.png" width="256">
 
-### Log a Habit Even
+### Log a Habit Event
 Allows a user to log a habit event, with an accompanying optional comment, photo, or location. <br/>
 
 <img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/habit_details.png" width="256">
