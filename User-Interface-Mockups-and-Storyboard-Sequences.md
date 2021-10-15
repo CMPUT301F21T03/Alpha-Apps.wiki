@@ -12,6 +12,11 @@ The All Habits activity, where a user will be brought to after successful login/
 
 <img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/all_habits-1.png" width="256">
 
+### Habit Details
+Allows a user to view an existing habit's details, such as reason, frequency, and date started. Also allows user to view prior habit events logged here, including a dynamic view of its image, location, and comment (if available). <br/>
+
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/habit_details-2.png" width="256">
+
 ### Add Habit
 The Add Habit activity, where a user can go to create a new habit to be tracked by the app. <br/>
 
@@ -31,6 +36,21 @@ The Today activity, which populates with a user's habits that are scheduled to b
 Allows a user to log a habit event, with an accompanying optional comment, photo, or location. <br/>
 
 <img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/habit_details.png" width="256">
+
+### Social Feed
+Populates with habit activities from other user's user is following. Displays comments, photos, and locations (if available) of habit events. <br/>
+
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/feed.png" width="256">
+
+### Friend's Habits
+Allows a user to see the habits of other user's they are following, in a similar fashion to how they could browse their own habits. <br/>
+
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/all_habits.png" width="256">
+
+### Social Notifications
+Popup allows user to view social notifications pertinent to user follow requests, to allow or deny them, and following updates, including whether a user has accepted or denied a follow request. <br/>
+
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/today_nohabits.png" width="256">
 
 
 
