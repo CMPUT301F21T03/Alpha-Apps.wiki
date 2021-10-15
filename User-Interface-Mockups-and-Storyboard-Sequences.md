@@ -2,17 +2,19 @@
 Main UI Layouts are shown and briefly explained here. Below, in the storyboard sequence, is a greater level of detail and explanation between each potential interaction a user could see within the app.
 
 ### Login/Signup Screen
-The first screen a user will be presented with when opening the app for the first time; prompts the user to either log into an existing account, or register for a new one.
-<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/login_signup.png" width="126">
+The first screen a user will be presented with when opening the app for the first time; prompts the user to either log into an existing account, or register for a new one. <br/>
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/login_signup.png" width="256">
 
 
 ### All Habits
-The All Habits activity, where a user will be brought to after successful login/registration. Displays all of users habits currently being tracked.
-![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/all_habits-1.png)
+The All Habits activity, where a user will be brought to after successful login/registration. Displays all of users habits currently being tracked. <br/>
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/all_habits-1.png" width="256">
+
 
 ### Today
-The Today activity, which populates with a user's habits that are scheduled to be done on the present day.
-![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/today.png)
+The Today activity, which populates with a user's habits that are scheduled to be done on the present day.<br/>
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/today.png" width="256">
+
 
 ## **Current Storyboard Sequence** <br/>
 Please zoom in to read comments along side UI elements and features to understand navigation and utility of application. File size of image is quite large, please allow a few seconds for image to load inline.<br/>
