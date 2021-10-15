@@ -13,15 +13,26 @@ The All Habits activity, where a user will be brought to after successful login/
 <img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/all_habits-1.png" width="256">
 
 ### Add Habit
-The Add Habit activity, where a user can go to create a new habit to be tracked by the app.
+The Add Habit activity, where a user can go to create a new habit to be tracked by the app. <br/>
+
 <img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/add_habit.png" width="256">
 
+### Edit Habit
+The Edit Habit activity, where a user can go to edit an existing habit to be tracked by the app. Shares many layout features with Add Habit layout, except values are pre-populated with existing information<br/>
 
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/edit_habit.png" width="256">
 
 ### Today
 The Today activity, which populates with a user's habits that are scheduled to be done on the present day.<br/>
 
 <img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/today.png" width="256">
+
+### Log a Habit Even
+Allows a user to log a habit event, with an accompanying optional comment, photo, or location. <br/>
+
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/habit_details.png" width="256">
+
+
 
 
 ## **Current Storyboard Sequence** <br/>
