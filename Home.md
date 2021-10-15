@@ -1,4 +1,5 @@
-# **Welcome to the Alpha-Apps wiki!** Home to our Habit Tracker app (name pending), in development for CMPUT 301's team project. 
+# **Welcome to the Alpha-Apps wiki!** 
+The home to our Habit Tracker app (name pending), in development for CMPUT 301's team project. 
 
 ## Team Members (CCID) [GitHub Username]
 - Eric (ebrisson) [ericrbrisson]
