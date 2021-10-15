@@ -62,4 +62,4 @@ Should you wish to download the image, a link can be found [here](https://github
 _Last edited: October 14, 2021_ <br/>
 Contributed by Eric, Moe, and Arthur as part of Project Part 2 deliverables
 
-![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/MyHabitTracker_storyboard.png)
+![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/EntireProject.png)
