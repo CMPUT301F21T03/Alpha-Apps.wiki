@@ -19,3 +19,7 @@ The home to our Habit Tracker app (name pending), in development for CMPUT 301's
      - Our team backlog, with actionable development tasks, currently sorted per Java class, can be found under the Projects panel, under Backlog [here](https://github.com/CMPUT301F21T03/Alpha-Apps/projects/1). Each card contains references to relevant user stories pertinent to that functionality. This project board's cards may eventually be converted into GitHub Issues for more organized tracking, and it makes more sense to have the items on this project board converted into Issues rather than the User Stories themselves.
 - CRC cards can be found on the Wiki, [here](https://github.com/CMPUT301F21T03/Alpha-Apps/wiki/CRC-Cards).
 - Application UI Mockups and Storyboard Sequences can be found on the Wiki, [here](https://github.com/CMPUT301F21T03/Alpha-Apps/wiki/User-Interface-Mockups-and-Storyboard-Sequences).
+
+### Project Part 3
+_Changes made based on Project Part 2 feedback:_
+* Product backlog: a few user story cards had story points that didn't correspond to the risk level.
