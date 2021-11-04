@@ -22,4 +22,10 @@ The home to our Habit Tracker app (name pending), in development for CMPUT 301's
 
 ### Project Part 3
 _Changes made based on Project Part 2 feedback:_
-* Product backlog: a few user story cards had story points that didn't correspond to the risk level.
+* Product backlog: a few user story cards had story points that didn't correspond to the risk level. The User Stories were updated to meet the new requirements as discussed in class, as well as the following changes to risk level:
+     * 1.5.1 risk level low -> medium
+     * 2.6.1 risk level low -> medium
+     * 3.1.1 risk level medium -> low
+     * 5.2.1 risk level low -> medium
+* All cards on the User Stories Project page have been converted into GitHub Issues, for easy tracking of progress, along side commentary throughout the solution.
+* CRC Cards: Interaction with HabitEvents was noted, and new cards to reflect changed internal design have been made.
