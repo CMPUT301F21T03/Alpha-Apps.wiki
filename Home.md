@@ -17,7 +17,7 @@ The home to our Habit Tracker app (name pending), in development for CMPUT 301's
 - The Backlog deliverable has been split into two sections:
      - User Stories, along with their risk level and story points, can be found under the Projects panel, under User Stories [here](https://github.com/CMPUT301F21T03/Alpha-Apps/projects/2). It is currently sorted by Haven't Started, In Progress, and Completed categories.
      - Our team backlog, with actionable development tasks, currently sorted per Java class, can be found under the Projects panel, under Backlog [here](https://github.com/CMPUT301F21T03/Alpha-Apps/projects/1). Each card contains references to relevant user stories pertinent to that functionality. This project board's cards may eventually be converted into GitHub Issues for more organized tracking, and it makes more sense to have the items on this project board converted into Issues rather than the User Stories themselves.
-- CRC cards can be found here, [here](CRC cards part3.pdf).
+- CRC cards can be found here, [here](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/CRC%20cards%20part3.pdf).
 - Application UI Mockups and Storyboard Sequences can be found on the Wiki, [here](https://github.com/CMPUT301F21T03/Alpha-Apps/wiki/User-Interface-Mockups-and-Storyboard-Sequences).
 
 ### Project Part 3
@@ -28,4 +28,4 @@ _Changes made based on Project Part 2 feedback:_
      * 3.1.1 risk level medium -> low
      * 5.2.1 risk level low -> medium
 * All cards on the User Stories Project page have been converted into GitHub Issues, for easy tracking of progress, along side commentary throughout the solution.
-* CRC Cards: Interaction with HabitEvents was noted, and new cards to reflect changed internal design have been made.
+* CRC Cards[here](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/CRC%20cards%20part3.pdf): Interaction with HabitEvents was noted, and new cards to reflect changed internal design have been made.
