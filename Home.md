@@ -28,4 +28,4 @@ _Changes made based on Project Part 2 feedback:_
      * 3.1.1 risk level medium -> low
      * 5.2.1 risk level low -> medium
 * All cards on the User Stories Project page have been converted into GitHub Issues, for easy tracking of progress, along side commentary throughout the solution.
-* CRC Cards[here](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/CRC%20cards%20part3.pdf): Interaction with HabitEvents was noted, and new cards to reflect changed internal design have been made.
+* [CRC Cards](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/CRC%20cards%20part3.pdf): Interaction with HabitEvents was noted, and new cards to reflect changed internal design have been made.
