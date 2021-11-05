@@ -115,6 +115,7 @@ Meeting notes:
 
 
 * Went over finalization process for project deadline upcoming
+* Most of assigned tasks from last week completed, just tidying some minor details up as new information from assignment description arrives
 * Lots of communication over small details that required collaboration
 * For example:
     * Firestore setup with Habit Events
