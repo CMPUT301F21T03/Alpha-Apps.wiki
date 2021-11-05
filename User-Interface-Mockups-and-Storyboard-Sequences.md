@@ -59,7 +59,7 @@ Popup allows user to view social notifications pertinent to user follow requests
 Please zoom in to read comments along side UI elements and features to understand navigation and utility of application. File size of image is quite large, please allow a few seconds for image to load inline.<br/>
 Should you wish to download the image, a link can be found [here](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/EntireProject.png).
 
-_Last edited: October 14, 2021_ <br/>
+_Last edited: November 5, 2021_ <br/>
 Contributed by Eric, Moe, and Arthur as part of Project Part 2 deliverables
 
 ![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/EntireProject.png)
