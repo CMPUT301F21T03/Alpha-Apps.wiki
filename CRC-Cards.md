@@ -16,6 +16,5 @@
 ![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/crc_ver2/crc_card_habit.png)
 ![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/crc_ver2/crc_card_bootscreen.png)
 ![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/crc_ver2/crc_card_daysofweek.png)
-![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/crc_ver2/crc_card_habiteventdialog.png)
 ![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/crc_ver2/crc_card_edithabitevent.png)
 ![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/crc_ver2/crc_card_user.png)
