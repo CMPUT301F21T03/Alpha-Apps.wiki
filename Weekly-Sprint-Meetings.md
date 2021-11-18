@@ -140,6 +140,7 @@ Meeting notes:
 * Since we were having our demo with our TA during this time frame, we decided to move our weekly sprint meeting to tonight to reorganize the team's goals for the last project part.
 * A list of remaining tasks has been created, see issue #91 on GitHub for full list. Will transfer these tasks to our GitHub Project boards this upcoming week as well. Tasks have been initially delegated to team members and we plan on crossing paths this week for help in implementation. 
      * Each team member is generally responsible for tidying up the UI of the frames they worked on in the last project part, to make it resemble more closely to our storyboard mockup (eg. Arthur worked on the Add Habit frame, thus will tidy up the UI for said frame, Eric did Habit Details, etc.)
+     * There are some bug fixes here and there around the application
      * As for new tasks, a quick overview:
           * Images for HabitEvents -> Jesse
           * General camera functionality -> Mathew
@@ -148,3 +149,4 @@ Meeting notes:
           * Social feed frame -> Eric (with help from Leah for Firestore)
           * Notifications -> Arthur
           * "Add friend" functionality for user followers/following -> Moe
+* Take a look at the issue for more specific details as to who is doing what as per this meeting.
