@@ -126,3 +126,25 @@ Meeting notes:
 * UML diagram to be created this week
     * Assignments to these tasks documented on GitHub
 * Updates soon to come from TA based on project part 2, will make changes this week as necessary
+
+---
+
+**November 7th, 2021**
+
+* Reading Week break, enjoyed some rest. Some small work was done here and there just to experiment with new features, like implementing the camera functionality, profile photos, etc. (thanks Mathew!)
+
+---
+
+**November 17th, 2021**
+
+* Since we were having our demo with our TA during this time frame, we decided to move our weekly sprint meeting to tonight to reorganize the team's goals for the last project part.
+* A list of remaining tasks has been created, see issue #91 on GitHub for full list. Will transfer these tasks to our GitHub Project boards this upcoming week as well. Tasks have been initially delegated to team members and we plan on crossing paths this week for help in implementation. 
+     * Each team member is generally responsible for tidying up the UI of the frames they worked on in the last project part, to make it resemble more closely to our storyboard mockup (eg. Arthur worked on the Add Habit frame, thus will tidy up the UI for said frame, Eric did Habit Details, etc.)
+     * As for new tasks, a quick overview:
+          * Images for HabitEvents -> Jesse
+          * General camera functionality -> Mathew
+          * Geolocation for HabitEvents -> Leah
+          * Habit progress indicator -> Arthur and Mathew
+          * Social feed frame -> Eric (with help from Leah for Firestore)
+          * Notifications -> Arthur
+          * "Add friend" functionality for user followers/following -> Moe
