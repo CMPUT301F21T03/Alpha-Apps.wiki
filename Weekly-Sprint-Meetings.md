@@ -151,3 +151,25 @@ _Meeting Agenda:_
           * Notifications -> Arthur
           * "Add friend" functionality for user followers/following -> Moe
 * Take a look at the issue for more specific details as to who is doing what as per this meeting.
+
+**November 24th, 2021**
+_Meeting Agenda:_
+* Go over feedback from prior project part with TA.
+* Status update on team members -- where is everybody at?
+     * Mathew -> lots of work done on location features
+     * Leah -> lots of work done on image features w/ Firestore
+     * Moe -> complete overhaul of UI to align with storyboard
+     * Jesse -> tailoring habit events and how they display in various frames
+     * Eric -> some UI changes and started work on social feed
+     * Arthur -> started work on Notifications
+     * + more from everybody
+* Just keep on keeping on until deadline!
+
+**November 28th and 29th, 2021**
+_Lots of impromptu Discord meetings ahead of deadline on a wide variety of topics:_
+* Progress bar implementation
+* Notifications implementation
+* Feed bug fixes
+* Followers/following implementation
+
+Final merges incoming!
