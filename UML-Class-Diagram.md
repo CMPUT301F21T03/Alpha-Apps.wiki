@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/UMLCLassDiagram_final.png)
+![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/UMLClassDiagram_final.png)
