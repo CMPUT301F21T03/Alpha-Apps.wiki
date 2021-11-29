@@ -4,7 +4,7 @@ Main UI Layouts are shown and briefly explained here. Below, in the storyboard s
 ### Login/Signup Screen
 The first screen a user will be presented with when opening the app for the first time; prompts the user to either log into an existing account, or register for a new one. <br/>
 
-<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/login_signup.png" width="256">
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/boot_screen.png" width="256">
 
 
 ### All Habits
@@ -59,7 +59,11 @@ Popup allows user to view social notifications pertinent to user follow requests
 Please zoom in to read comments along side UI elements and features to understand navigation and utility of application. File size of image is quite large, please allow a few seconds for image to load inline.<br/>
 Should you wish to download the image, a link can be found [here](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/EntireProject.png).
 
-_Last edited: November 5, 2021_ <br/>
+_Last edited: November 29, 2021_ <br/>
+Updated by Moe
+
+_November 5, 2021_ <br/>
 Contributed by Eric, Moe, and Arthur as part of Project Part 2 deliverables
 
-![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/EntireProject.png)
+
+![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/EntireProject_final.png)
