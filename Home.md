@@ -111,4 +111,4 @@ GitHub was comprehensively used for the creation of this project, with the use o
 
 11. Known Issues
 
-We were having last-minute troubles with our backend implementation of Notifications and Pending Requests, since they provide two ways to follow other users. For the Part 4 submission, we have hidden notifications from the UI but the functionality is still baked in underneath. Perhaps in a later commit we will try to tidy it up, but thankfully it's not required for the end of the project -- users can still add one another through the Profile frame.
+We were having last-minute troubles with our backend implementation of Notifications and Pending Requests, since they provide two ways to follow other users, and don't communicate updates in pending following requests properly. For the Part 4 submission, we have hidden notifications from the UI but the functionality is still baked in underneath. Perhaps in a later commit we will try to tidy it up, but thankfully it's not required for the end of the project -- users can still add one another through the Profile frame.
