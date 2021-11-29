@@ -45,7 +45,7 @@ Populates with habit activities from other user's user is following. Displays co
 ### Friend's Habits
 Allows a user to see the habits of other user's they are following, in a similar fashion to how they could browse their own habits. <br/>
 
-<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/all_habits.png" width="256">
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/user_page_final.png" width="256">
 
 ### Social Notifications
 Popup allows user to view social notifications pertinent to user follow requests, to allow or deny them, and following updates, including whether a user has accepted or denied a follow request. <br/>
