@@ -63,3 +63,8 @@ To be done after reading week. Will demo the app to our mentor TA with our curre
 
 10. Tool Use
 GitHub was comprehensively used for the creation of this project, with the use of GitHub Projects, GitHub Actions for our continuous integration, GitHub wiki for our bookkeeping, and much more.
+
+### Project Part 4
+_Changes made based on Project Part 3 feedback:_
+* Renamed some ambiguous classes for better clarity, ie. Main.class -> MainActivity.class
+* Color coded UML diagram to further clarify some ambiguities between Entity classes, GUI classes, etc.
