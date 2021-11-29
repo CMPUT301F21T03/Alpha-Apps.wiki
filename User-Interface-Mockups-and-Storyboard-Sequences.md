@@ -10,7 +10,7 @@ The first screen a user will be presented with when opening the app for the firs
 ### All Habits
 The All Habits activity, where a user will be brought to after successful login/registration. Displays all of users habits currently being tracked. <br/>
 
-<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/all_habits-1.png" width="256">
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/all_habits_final.png" width="256">
 
 ### Habit Details
 Allows a user to view an existing habit's details, such as reason, frequency, and date started. Also allows user to view prior habit events logged here, including a dynamic view of its image, location, and comment (if available). <br/>
@@ -30,7 +30,7 @@ The Edit Habit activity, where a user can go to edit an existing habit to be tra
 ### Today
 The Today activity, which populates with a user's habits that are scheduled to be done on the present day.<br/>
 
-<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/today.png" width="256">
+<img src="https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/today_final.png" width="256">
 
 ### Log a Habit Event
 Allows a user to log a habit event, with an accompanying optional comment, photo, or location. <br/>
