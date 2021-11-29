@@ -66,4 +66,4 @@ _November 5, 2021_ <br/>
 Contributed by Eric, Moe, and Arthur as part of Project Part 2 deliverables
 
 
-![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/EntireProject_final.png)
+![](https://github.com/CMPUT301F21T03/Alpha-Apps/blob/main/wiki/EntireProjectFinal.png)
