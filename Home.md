@@ -98,7 +98,7 @@ On top of our weekly meetings on Wednesdays with our mentor TA, our team also ho
 User stories to be tackled by each group member is documented as shown on our project board User Stories. Additionally, we maintained communication nearly daily throughout our Discord server text chat. Should further documentation be required, we can share our Discord communication. Our practice typically involves work done by a pair or an individual, and then when their functionality is ready to be merged with the main code base, another team member will come in to resolve any merge conflicts and merge the pull request, so the team is looped in at all times (this is documented as per our pull request history). In this way, whatever code-base on main is always the most recent _functioning_ version of our app, so steady progress can be easily and effectively tracked. As also shown in commit and pull request history, riskier requirements were done earlier. For example, Firestore related functionality and navigation bar functionality was set up much earlier in the project development, as to assure access to the database and core frame navigation to each team member when working on their own tasks. Additionally, continuous integration was setup through GitHub Actions to help with testing.
 
 9. Demonstration
-To be done this week. Will demo the app to our lab!
+To be done this week. Will demo the app to our lab, with each of our team members!
 
 10. Tool Use
 GitHub was comprehensively used for the creation of this project, with the use of GitHub Projects, GitHub Actions for our continuous integration, GitHub wiki for our bookkeeping, and much more.
